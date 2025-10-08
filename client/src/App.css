@@ -53,3 +53,17 @@ button:hover {
   color: red;
   margin-top: 0.5rem;
 }
+.history {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
